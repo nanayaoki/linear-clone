@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linear Clone</title>
+  <meta name="description" content="Linear streamlines issues, cycles, and product roadmaps. Built for high-performance teams." />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+<!-- ===================================================
+     NAVIGATION
+=================================================== -->
+<nav class="nav" id="navbar">
+  <div class="nav__inner">
+
+    <a href="#" class="nav__logo">
+      <span class="nav-logo__icon">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1.5 8.5L8.5 1.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M3.5 10.5L10.5 3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+        </svg>
+      </span>
+      Linear
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="#features" class="nav__link">Product</a></li>
+      <li><a href="#method" class="nav__link">Resources</a></li>
+      <li><a href="#" class="nav__link">Customers</a></li>
+      <li><a href="#integrations" class="nav__link">Pricing</a></li>
+      <li><a href="#" class="nav__link">Now</a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <a href="#" class="btn btn--ghost">Log in</a>
+      <a href="#" class="btn btn--secondary">Sign up</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===================================================
+     HERO
+=================================================== -->
+<section class="hero">
+  <div class="hero__glow"></div>
+  <div class="container">
+
+    <div class="hero__badge-wrap">
+      <a href="#" class="badge badge--accent">
+        <span class="badge__dot"></span>
+        Introducing Linear Asks — AI-native issue triage
+      </a>
+    </div>
+
+    <h1 class="hero__heading">
+      The product development<br>
+      <span class="gradient-text">system for teams and agents</span>
+      teams
+    </h1>
+
+    <p class="hero__sub">
+      Purpose-built for planning and building products. Designed for the AI era.
+    </p>
+
+    <div class="hero__cta-group">
+      <a href="#" class="btn btn--gradient btn--lg">
+        Start for free
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2.5 7h9M8 3.5L11.5 7 8 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a href="#" class="btn btn--secondary btn--lg">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M5.5 5l4 2-4 2V5z" fill="currentColor"/>
+        </svg>
+        Watch demo
+      </a>
+    </div>
+
+    <div class="hero__social-proof">
+      <div class="hero__avatars">
+        <div class="hero__avatar" style="background:linear-gradient(135deg,#667eea,#764ba2);"></div>
+        <div class="hero__avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c);"></div>
+        <div class="hero__avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe);"></div>
+        <div class="hero__avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7);"></div>
+      </div>
+      <span class="hero__proof-text">Trusted by <strong style="color:var(--color-text-primary)">10,000+</strong> engineering teams</span>
+    </div>
+
+    <!-- App Preview -->
+    <div class="hero__preview-wrap">
+      <div class="app-preview">
+        <!-- Title bar -->
+        <div class="app-preview__bar">
+          <div class="app-preview__dot app-preview__dot--red"></div>
+          <div class="app-preview__dot app-preview__dot--yellow"></div>
+          <div class="app-preview__dot app-preview__dot--green"></div>
+          <span class="app-preview__bar-label">linear.app — Engineering</span>
+        </div>
+
+        <!-- Body: sidebar + main -->
+        <div class="app-preview__body">
+
+          <!-- Sidebar -->
+          <div class="app-preview__sidebar">
+            <div class="sidebar-workspace">
+              <div class="sidebar-workspace__icon"></div>
+              <span class="sidebar-workspace__name">Acme Corp</span>
+            </div>
+
+            <div class="sidebar-section-label">Workspace</div>
+            <div class="sidebar-item sidebar-item--active">
+              <span class="sidebar-item__icon">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="1" y="1" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="8" y="1" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="1" y="8" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="8" y="8" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+              </span>
+              My Issues
+            </div>
+            <div class="sidebar-item">
+              <span class="sidebar-item__icon">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.2"/>
+                  <path d="M7 4.5V7l1.5 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              Cycles
+            </div>
+            <div class="sidebar-item">
+              <span class="sidebar-item__icon">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M1.5 10.5L5 4l3 4 2-2.5 2.5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              Roadmaps
+            </div>
+            <div class="sidebar-item">
+              <span class="sidebar-item__icon">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M2 4h10M2 7h7M2 10h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              Projects
+            </div>
+
+            <div class="sidebar-section-label" style="margin-top:12px;">Teams</div>
+            <div class="sidebar-item">
+              <span class="sidebar-team-dot" style="background:rgba(94,106,210,0.5);"></span>
+              Engineering
+            </div>
+            <div class="sidebar-item">
+              <span class="sidebar-team-dot" style="background:rgba(76,175,128,0.5);"></span>
+              Design
+            </div>
+            <div class="sidebar-item">
+              <span class="sidebar-team-dot" style="background:rgba(251,146,60,0.5);"></span>
+              Product
+            </div>
+          </div>
+
+          <!-- Main -->
+          <div class="app-preview__main">
+            <div class="app-main-header">
+              <div>
+                <div class="app-main-title">Engineering</div>
+                <div class="app-main-meta">24 issues</div>
+              </div>
+              <div class="app-main-tags">
+                <span class="issue-tag issue-tag--purple">In Progress</span>
+                <span class="issue-tag issue-tag--blue">Filters</span>
+              </div>
+            </div>
+
+            <div class="issue-row">
+              <div class="issue-status issue-status--doing"></div>
+              <span class="issue-id">ENG-142</span>
+              <span class="issue-title">Migrate authentication to OAuth 2.0</span>
+              <span class="issue-tag issue-tag--orange">High</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--todo"></div>
+              <span class="issue-id">ENG-143</span>
+              <span class="issue-title">Implement real-time collaboration cursors</span>
+              <span class="issue-tag issue-tag--purple">Feature</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--doing"></div>
+              <span class="issue-id">ENG-144</span>
+              <span class="issue-title">Fix race condition in webhook delivery</span>
+              <span class="issue-tag issue-tag--red">Bug</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--done"></div>
+              <span class="issue-id">ENG-139</span>
+              <span class="issue-title">Add batch operations to issues API</span>
+              <span class="issue-tag issue-tag--green">Done</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--todo"></div>
+              <span class="issue-id">ENG-145</span>
+              <span class="issue-title">Design system token migration to v3</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--todo"></div>
+              <span class="issue-id">ENG-146</span>
+              <span class="issue-title">Optimize database query performance</span>
+              <span class="issue-tag issue-tag--blue">Backend</span>
+            </div>
+            <div class="issue-row">
+              <div class="issue-status issue-status--cancel"></div>
+              <span class="issue-id">ENG-135</span>
+              <span class="issue-title">Upgrade legacy Redux store to Zustand</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================================================
+     LOGOS MARQUEE
+=================================================== -->
+<div class="logos-section">
+  <p class="logos-section__label">Trusted by teams at the world's best companies</p>
+  <div class="logos-section__track">
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z"/></svg>
+      Stripe
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 22.525H0l12-21.05 12 21.05z"/></svg>
+      Vercel
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 38 57" fill="currentColor"><path d="M19 0C8.507 0 0 8.507 0 19s8.507 19 19 19 19-8.507 19-19S29.493 0 19 0zm0 28.5c-5.247 0-9.5-4.253-9.5-9.5S13.753 9.5 19 9.5s9.5 4.253 9.5 9.5-4.253 9.5-9.5 9.5z"/></svg>
+      Figma
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      Notion
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+      Loom
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      Supabase
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      Clerk
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      Raycast
+    </span>
+    <!-- duplicate for seamless loop -->
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z"/></svg>
+      Stripe
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 22.525H0l12-21.05 12 21.05z"/></svg>
+      Vercel
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 38 57" fill="currentColor"><path d="M19 0C8.507 0 0 8.507 0 19s8.507 19 19 19 19-8.507 19-19S29.493 0 19 0zm0 28.5c-5.247 0-9.5-4.253-9.5-9.5S13.753 9.5 19 9.5s9.5 4.253 9.5 9.5-4.253 9.5-9.5 9.5z"/></svg>
+      Figma
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      Notion
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+      Loom
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      Supabase
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      Clerk
+    </span>
+    <span class="logo-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      Raycast
+    </span>
+  </div>
+</div>
+
+<!-- ===================================================
+     STATS
+=================================================== -->
+<section class="section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item"><span class="stat-item__number">10k+</span><span class="stat-item__label">Teams worldwide</span></div>
+      <div class="stat-item"><span class="stat-item__number">2M+</span><span class="stat-item__label">Issues resolved</span></div>
+      <div class="stat-item"><span class="stat-item__number">99.9%</span><span class="stat-item__label">Uptime SLA</span></div>
+      <div class="stat-item"><span class="stat-item__number">&lt;100ms</span><span class="stat-item__label">Avg response time</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider-glow" />
+
+<!-- ===================================================
+     FEATURES GRID
+=================================================== -->
+<section class="section" id="features">
+  <div class="container">
+
+    <div style="text-align:center; margin-bottom: clamp(3rem,6vw,5rem);">
+      <span class="section__eyebrow">Features</span>
+      <h2 style="max-width:580px;margin-inline:auto;margin-top:var(--space-3);">Everything your team needs to ship faster</h2>
+      <p style="max-width:480px;margin-inline:auto;margin-top:var(--space-4);">Purpose-built for modern product teams. No bloat. Just the tools you actually use every day.</p>
+    </div>
+
+    <!-- Row 1: 3 cards -->
+    <div class="grid-3" style="margin-bottom:var(--space-5);">
+
+      <!-- Issue tracking -->
+      <div class="feat-card feat-card--accent">
+        <div class="feat-icon-wrap">
+          <!-- Lines icon (issue tracking) -->
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 24h44" stroke="#5e6ad2" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 36h34" stroke="#7c6af5" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 48h22" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4 class="feat-card__title">Issue tracking</h4>
+        <p class="feat-card__desc">Create, assign, and resolve issues with blazing speed. Keyboard-first design means your hands never leave the keys.</p>
+      </div>
+
+      <!-- Cycles -->
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <!-- Circle clock icon -->
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="36" cy="36" r="24" stroke="#7c6af5" stroke-width="3.5"/>
+            <path d="M36 22v14l9 9" stroke="#7c6af5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h4 class="feat-card__title">Cycles</h4>
+        <p class="feat-card__desc">Time-boxed sprints that help your team maintain momentum and ship with consistency, every single cycle.</p>
+      </div>
+
+      <!-- Roadmaps -->
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <!-- Mountain / M-shape icon -->
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 54L26 26L36 38L46 22L62 54" stroke="#4a8aff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h4 class="feat-card__title">Roadmaps</h4>
+        <p class="feat-card__desc">Plan and visualize your product roadmap. Communicate strategy clearly to your whole organization.</p>
+      </div>
+
+    </div>
+
+    <!-- Row 2: 2 cards — projects normal width, AI wide -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);" class="features-row2">
+
+      <!-- Projects -->
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <!-- 4-square icon -->
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="10" width="22" height="22" rx="4" stroke="#38bdf8" stroke-width="3.5"/>
+            <rect x="40" y="10" width="22" height="22" rx="4" stroke="#38bdf8" stroke-width="3.5"/>
+            <rect x="10" y="40" width="22" height="22" rx="4" stroke="#38bdf8" stroke-width="3.5"/>
+            <rect x="40" y="40" width="22" height="22" rx="4" stroke="#38bdf8" stroke-width="3.5"/>
+            <path d="M36 21h0M21 36h0M51 36h0M36 51h0" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4 class="feat-card__title">Projects</h4>
+        <p class="feat-card__desc">Group related issues into projects. Track progress toward milestones and keep stakeholders in the loop.</p>
+      </div>
+
+      <!-- Linear AI -->
+      <div class="feat-card feat-card--accent">
+        <div class="feat-card__inner" style="display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-6);">
+          <div>
+            <div class="feat-icon-wrap">
+              <!-- Star icon -->
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M36 10L41.5 26.5H59L45 36.5L50.5 53L36 43L21.5 53L27 36.5L13 26.5H30.5L36 10Z" stroke="#a855f7" stroke-width="3.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h4 class="feat-card__title">Linear AI</h4>
+            <p class="feat-card__desc">Let AI handle the routine. Auto-assign issues, generate sub-tasks, triage bug reports, and summarize long threads in seconds.</p>
+          </div>
+          <span class="badge badge--accent" style="flex-shrink:0;margin-top:4px;">New</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================================================
+     FEATURE: Speed / Method
+=================================================== -->
+<section class="section" id="method" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,0.008) 50%,transparent);">
+  <div class="container">
+    <div class="grid-feature">
+
+      <div class="feature__content">
+        <span class="section__eyebrow">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><polygon points="5,0 10,10 0,10"/></svg>
+          Built for speed
+        </span>
+        <h2 class="section__heading">Designed to move at the speed of thought</h2>
+        <p class="section__sub" style="margin-bottom:var(--space-8);">Linear is opinionated about performance. Every interaction is optimized for sub-50ms response times. Your tools should feel as fast as your mind.</p>
+
+        <div class="feature__checklist">
+          <div class="feature__check-item">
+            <span class="check-icon">
+              <svg width="9" height="9" viewBox="0 0 9 9" fill="none"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="#5e6ad2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Global keyboard shortcuts for everything
+          </div>
+          <div class="feature__check-item">
+            <span class="check-icon">
+              <svg width="9" height="9" viewBox="0 0 9 9" fill="none"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="#5e6ad2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Instant search across all issues and docs
+          </div>
+          <div class="feature__check-item">
+            <span class="check-icon">
+              <svg width="9" height="9" viewBox="0 0 9 9" fill="none"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="#5e6ad2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Offline-first with background sync
+          </div>
+        </div>
+
+        <a href="#" class="btn btn--primary">Learn the method
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5h9M8 3l3 3.5-3 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="feature__visual">
+        <div class="cmd-menu">
+          <div class="cmd-menu__search">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 10l2.5 2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            <span class="cmd-menu__placeholder">Search commands...</span>
+            <span class="cmd-menu__shortcut">⌘K</span>
+          </div>
+          <div class="cmd-menu__section-label">Quick actions</div>
+          <div class="cmd-menu__item cmd-menu__item--active">
+            <span class="cmd-menu__item-left"><span>➕</span><span>New issue</span></span>
+            <span class="cmd-menu__kb">C</span>
+          </div>
+          <div class="cmd-menu__item">
+            <span class="cmd-menu__item-left"><span>🔍</span><span>Search issues</span></span>
+            <span class="cmd-menu__kb">⌘P</span>
+          </div>
+          <div class="cmd-menu__item">
+            <span class="cmd-menu__item-left"><span>🔄</span><span>Switch team</span></span>
+            <span class="cmd-menu__kb">⌘1</span>
+          </div>
+          <div class="cmd-menu__item">
+            <span class="cmd-menu__item-left"><span>📋</span><span>View my issues</span></span>
+            <span class="cmd-menu__kb">I</span>
+          </div>
+          <div class="cmd-menu__item">
+            <span class="cmd-menu__item-left"><span>🗓</span><span>Current cycle</span></span>
+            <span class="cmd-menu__kb">Q</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================
+     FEATURE: Integrations
+=================================================== -->
+<section class="section" id="integrations">
+  <div class="container">
+    <div class="grid-feature grid-feature--rev">
+
+      <div class="feature__content">
+        <span class="section__eyebrow">Integrations</span>
+        <h2 class="section__heading">Works with your existing stack</h2>
+        <p class="section__sub" style="margin-bottom:var(--space-8);">Connect Linear to GitHub, GitLab, Slack, Figma, Notion, and 50+ more tools your team already relies on.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:var(--space-8);">
+          <span class="badge badge--neutral">GitHub</span>
+          <span class="badge badge--neutral">GitLab</span>
+          <span class="badge badge--neutral">Slack</span>
+          <span class="badge badge--neutral">Figma</span>
+          <span class="badge badge--neutral">Notion</span>
+          <span class="badge badge--neutral">Zendesk</span>
+          <span class="badge badge--neutral">Sentry</span>
+          <span class="badge badge--accent">+50 more</span>
+        </div>
+        <a href="#" class="btn btn--secondary">Browse integrations
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5h9M8 3l3 3.5-3 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="feature__visual">
+        <div class="int-hub">
+          <svg class="int-hub__lines" viewBox="0 0 240 240" fill="none">
+            <line x1="120" y1="120" x2="120" y2="30"  stroke="rgba(94,106,210,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+            <line x1="120" y1="120" x2="210" y2="120" stroke="rgba(94,106,210,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+            <line x1="120" y1="120" x2="120" y2="210" stroke="rgba(94,106,210,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+            <line x1="120" y1="120" x2="30"  y2="120" stroke="rgba(94,106,210,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+          </svg>
+          <div class="int-hub__center">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M3 20L14 4l4 6 4-4 3 14" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--t">⚡</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--r">🔗</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--b">🐙</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--l">💬</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--tr">🎨</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--br">📊</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--bl">🔔</div>
+          <div class="int-hub__orbit-item int-hub__orbit-item--tl">📝</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="divider-glow" />
+
+<!-- ===================================================
+     TESTIMONIALS
+=================================================== -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:var(--space-12);">
+      <span class="section__eyebrow">Testimonials</span>
+      <h2 style="max-width:460px;margin-inline:auto;margin-top:var(--space-3);">Loved by engineering teams everywhere</h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <p class="testimonial-card__quote">"Linear completely changed how our team works. The speed is unmatched — it feels like the tool was built specifically for the way engineers actually think."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#667eea,#764ba2);">JL</div>
+          <div>
+            <div class="testimonial-card__name">Jake Lin</div>
+            <div class="testimonial-card__role">CTO at Vercel</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-card__quote">"We tried everything. Jira, GitHub issues, Asana. Nothing came close. Linear's opinionated design means less configuration and more shipping."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c);">SM</div>
+          <div>
+            <div class="testimonial-card__name">Sarah M.</div>
+            <div class="testimonial-card__role">VP Engineering at Figma</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-card__quote">"The keyboard shortcuts alone are worth switching for. Our team's throughput doubled in the first month. I'm not exaggerating."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7);color:#1a3a2a;">AK</div>
+          <div>
+            <div class="testimonial-card__name">Alex Kim</div>
+            <div class="testimonial-card__role">Founder at Raycast</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================
+     CTA
+=================================================== -->
+<section class="cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <span class="section__eyebrow" style="justify-content:center;margin-bottom:var(--space-5);">Get started today</span>
+    <h2 style="font-size:clamp(var(--text-3xl),5vw,var(--text-6xl));max-width:640px;margin-inline:auto;margin-bottom:var(--space-5);">
+      Start building what matters.<br>
+      <span class="gradient-text">Ship faster, together.</span>
+    </h2>
+    <p style="max-width:400px;margin-inline:auto;margin-bottom:var(--space-10);">Free for up to 10 members. No credit card required. Set up your workspace in under 5 minutes.</p>
+    <div class="hero__cta-group">
+      <a href="#" class="btn btn--gradient btn--lg">Start for free</a>
+      <a href="#" class="btn btn--secondary btn--lg">Talk to sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================
+     FOOTER
+=================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div>
+        <a href="#" class="nav__logo" style="display:inline-flex;margin-bottom:var(--space-3);">
+          <span class="nav-logo__icon">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M1.5 8.5L8.5 1.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M3.5 10.5L10.5 3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+            </svg>
+          </span>
+          Linear
+        </a>
+        <p class="footer__brand-desc">The issue tracking tool you'll enjoy using. Built for high-performance teams.</p>
+      </div>
+
+      <div>
+        <div class="footer-col__title">Product</div>
+        <ul class="footer-col__links">
+          <li><a href="#" class="footer-col__link">Features</a></li>
+          <li><a href="#" class="footer-col__link">Integrations</a></li>
+          <li><a href="#" class="footer-col__link">Pricing</a></li>
+          <li><a href="#" class="footer-col__link">Changelog</a></li>
+          <li><a href="#" class="footer-col__link">Download</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col__title">Company</div>
+        <ul class="footer-col__links">
+          <li><a href="#" class="footer-col__link">About</a></li>
+          <li><a href="#" class="footer-col__link">Blog</a></li>
+          <li><a href="#" class="footer-col__link">Careers</a></li>
+          <li><a href="#" class="footer-col__link">Customer stories</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col__title">Resources</div>
+        <ul class="footer-col__links">
+          <li><a href="#" class="footer-col__link">Documentation</a></li>
+          <li><a href="#" class="footer-col__link">API reference</a></li>
+          <li><a href="#" class="footer-col__link">Status</a></li>
+          <li><a href="#" class="footer-col__link">Community</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col__title">Legal</div>
+        <ul class="footer-col__links">
+          <li><a href="#" class="footer-col__link">Privacy</a></li>
+          <li><a href="#" class="footer-col__link">Terms</a></li>
+          <li><a href="#" class="footer-col__link">Security</a></li>
+          <li><a href="#" class="footer-col__link">Cookies</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2024 Linear Orbit, Inc. All rights reserved.</span>
+      <div class="footer__social">
+        <a href="#" class="footer__social-btn" aria-label="Twitter">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M12.6.75h2.454l-5.36 6.778 6.306 8.472H9.962l-3.867-5.079-4.42 5.079H-.005l5.733-6.687L-.17.75h5.063l3.495 5.116L12.6.75zm-.86 13.028h1.36L4.323 2.195H2.865l8.875 11.583z"/></svg>
+        </a>
+        <a href="#" class="footer__social-btn" aria-label="GitHub">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
+        <a href="#" class="footer__social-btn" aria-label="LinkedIn">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 01.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('nav--scrolled', window.scrollY > 20);
+  }, { passive: true });
+</script>
+
+</body>
+</html>
